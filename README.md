@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project automates HR attendance processing by converting raw attendance data into Excel reports and dashboards. It performs data cleaning, attendance analysis, KPI calculations, and chart generation, helping HR teams monitor daily, monthly, and yearly attendance records.
+This project automates HR attendance processing by converting raw attendance data into Excel reports and dashboards and interactive web based analytics. It performs data cleaning, attendance analysis, KPI calculations, and chart generation, helping HR teams monitor daily, monthly, and yearly attendance records.
 
 ## Features
 
@@ -19,6 +19,7 @@ This project automates HR attendance processing by converting raw attendance dat
 - Builds a professional Excel dashboard using a reusable dashboard template.
 - Automatically embeds generated charts into the Excel dashboard.
 - Saves the cleaned attendance dataset for future analysis.
+- Interactive streamlit dashboard showing attendece records, imp kpis and charts for better analytics
 
 ## Technologies Used
 
@@ -31,6 +32,7 @@ This project automates HR attendance processing by converting raw attendance dat
 - Matplotlib
 - Shutil
 - Glob
+- Streamlit
 
 ## How to Run
 
@@ -66,12 +68,21 @@ Data/
 python HR_automation.py
 ```
 
+### 4. Run Streamlit Dashboard
+
+After the automation generates the cleaned attendance dataset, run:
+```bash
+streamlit run hr_streamlit.py
+```
+The interactive HR dashboard will open in your default web browser.
+
 ## Project Structure
 
 ```text
 HR_Attendance_Automation/
 │
 ├── HR_automation.py
+├── hr_streamlit.py
 ├── requirements.txt
 ├── README.md
 ├── LICENSE
@@ -123,13 +134,23 @@ After execution, the project generates:
 - Saves the Excel final report
 - Archives processed attendance files
 
+Streamlit Dashboard
+
+- Interactive HR attendance dashboard.
+- Employee and date range filters.
+- Attendance KPI cards.
+- Daily attendance trend charts.
+- Employee-wise working hours analysis.
+- Overtime analysis.
+
+Interactive attendance data table.
+
 ## Future Improvement
 
 - Add email automation for sending attendance reports
 - Add database integration for storing attendance data
 - Add API integration for connecting with HR systems
 - Add automated scheduling for daily or monthly processing
-- Add advanced dashboard filtering and analytics
 
 
 ## License
