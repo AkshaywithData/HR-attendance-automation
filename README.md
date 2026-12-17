@@ -19,7 +19,7 @@ This project automates HR attendance processing by converting raw attendance dat
 - Builds a professional Excel dashboard using a reusable dashboard template.
 - Automatically embeds generated charts into the Excel dashboard.
 - Saves the cleaned attendance dataset for future analysis.
-- Interactive streamlit dashboard showing attendece records, imp kpis and charts for better analytics
+- Provides interactive streamlit dashboard showing attendance records, important kpis and charts for better analytics
 
 ## Technologies Used
 
